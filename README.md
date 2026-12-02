@@ -3,12 +3,12 @@
 > The **Brazilian Portuguese** version of this policy is the primary one. This English version is
 > provided for convenience; if the two disagree, the Portuguese text prevails.
 
-**App:** Encaixa: Offline Block Puzzle
-**Package name:** `com.talero.encaixa`
-**Data controller:** Individual Entrepreneur LEU KRASOUSKI, trading as Talero Apps (Tbilisi, Georgia)
-**Contact:** talero.dev@gmail.com
-**Last updated:** December 2, 2026
-**Document version:** 1.1
+- **App:** Encaixa: Offline Block Puzzle
+- **Package name:** `com.talero.encaixa`
+- **Data controller:** Individual Entrepreneur LEU KRASOUSKI, trading as Talero Apps (Tbilisi, Georgia)
+- **Contact:** talero.dev@gmail.com
+- **Last updated:** December 2, 2026
+- **Document version:** 1.1
 
 ---
 
@@ -26,10 +26,10 @@ Proteção de Dados (Law 13.709/2018, "LGPD") and under the EU General Data Prot
 ("GDPR"), is **Individual Entrepreneur LEU KRASOUSKI, trading as Talero Apps** ("Talero Apps",
 "we"), an individual entrepreneur registered in the Registry of Entrepreneurs of Georgia (National
 Agency of Public Registry) under identification number **306553501**, based in Tbilisi, Georgia.
-The postal address is available on request at **talero.dev@gmail.com**, which is also how to reach us.
+The postal address is available on request by e-mail at **talero.dev@gmail.com**.
 
-That address is also the channel for the rights described in §15 and serves as the contact for the
-data protection officer / *encarregado* (LGPD art. 41).
+That e-mail address is how to reach us: it is also the channel for the rights described in §15 and
+serves as the contact for the data protection officer / *encarregado* (LGPD art. 41).
 
 Talero Apps is established in Georgia, outside the European Union, the European Economic Area and
 the United Kingdom. It has not designated a representative under Art. 27 GDPR or Art. 27 UK GDPR;
@@ -347,10 +347,10 @@ notes. Continuing to use the app after an update means you are aware of the new 
 
 ## 17. Contact
 
-**Data controller:** Individual Entrepreneur LEU KRASOUSKI, trading as Talero Apps
-**Registration:** Registry of Entrepreneurs of Georgia (National Agency of Public Registry), identification number 306553501
-**Location:** Tbilisi, Georgia (postal address available on request at talero.dev@gmail.com)
-**Privacy contact:** talero.dev@gmail.com
+- **Data controller:** Individual Entrepreneur LEU KRASOUSKI, trading as Talero Apps
+- **Registration:** Registry of Entrepreneurs of Georgia (National Agency of Public Registry), identification number 306553501
+- **Location:** Tbilisi, Georgia (postal address available on request at talero.dev@gmail.com)
+- **Privacy contact:** talero.dev@gmail.com
 
 ---
 
@@ -375,12 +375,12 @@ The three Firebase components are present only in the configuration described in
 > Versão primária: **português do Brasil**. A versão em inglês desta política é uma tradução de
 > cortesia; em caso de divergência, prevalece este texto.
 
-**Aplicativo:** Encaixa: Blocos Offline
-**Identificador do pacote:** `com.talero.encaixa`
-**Controlador dos dados:** Individual Entrepreneur LEU KRASOUSKI, que atua sob o nome comercial Talero Apps (Tbilisi, Geórgia)
-**Contato:** talero.dev@gmail.com
-**Última atualização:** 2 de dezembro de 2026
-**Versão do documento:** 1.1
+- **Aplicativo:** Encaixa: Blocos Offline
+- **Identificador do pacote:** `com.talero.encaixa`
+- **Controlador dos dados:** Individual Entrepreneur LEU KRASOUSKI, que atua sob o nome comercial Talero Apps (Tbilisi, Geórgia)
+- **Contato:** talero.dev@gmail.com
+- **Última atualização:** 2 de dezembro de 2026
+- **Versão do documento:** 1.1
 
 ---
 
@@ -397,11 +397,10 @@ O controlador dos dados tratados por este aplicativo, nos termos da Lei nº 13.7
 **Individual Entrepreneur LEU KRASOUSKI, que atua sob o nome comercial Talero Apps** ("Talero
 Apps"), empresário individual inscrito no Registro de Empresários da Geórgia (Agência Nacional do
 Registro Público) sob o número de identificação **306553501**, estabelecido em Tbilisi, Geórgia. O
-endereço postal é informado mediante solicitação pelo e-mail **talero.dev@gmail.com**, que também é
-o nosso canal de contato.
+endereço postal é informado mediante solicitação pelo e-mail **talero.dev@gmail.com**.
 
-Esse mesmo endereço é o canal para exercer os direitos descritos na §15 e funciona como contato do
-encarregado pelo tratamento de dados pessoais (LGPD, art. 41). Para o Regulamento Geral de Proteção
+Esse e-mail é o nosso canal de contato: é também o canal para exercer os direitos descritos na §15 e
+funciona como contato do encarregado pelo tratamento de dados pessoais (LGPD, art. 41). Para o Regulamento Geral de Proteção
 de Dados da União Europeia (GDPR), a **Talero Apps** atua como *controller*.
 
 A Talero Apps está estabelecida na Geórgia, fora da União Europeia, do Espaço Econômico Europeu e do
@@ -735,10 +734,10 @@ tomou conhecimento da nova versão.
 
 ## 17. Contato
 
-**Controlador dos dados:** Individual Entrepreneur LEU KRASOUSKI, que atua sob o nome comercial Talero Apps
-**Registro:** Registro de Empresários da Geórgia (Agência Nacional do Registro Público), número de identificação 306553501
-**Localização:** Tbilisi, Geórgia (endereço postal disponível mediante solicitação pelo e-mail talero.dev@gmail.com)
-**Contato de privacidade:** talero.dev@gmail.com
+- **Controlador dos dados:** Individual Entrepreneur LEU KRASOUSKI, que atua sob o nome comercial Talero Apps
+- **Registro:** Registro de Empresários da Geórgia (Agência Nacional do Registro Público), número de identificação 306553501
+- **Localização:** Tbilisi, Geórgia (endereço postal disponível mediante solicitação pelo e-mail talero.dev@gmail.com)
+- **Contato de privacidade:** talero.dev@gmail.com
 
 ---
 
