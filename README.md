@@ -3,12 +3,12 @@
 > The **Brazilian Portuguese** version of this policy is the primary one. This English version is
 > provided for convenience; if the two disagree, the Portuguese text prevails.
 
-**App:** Encaixa: Offline Block Puzzle
-**Package name:** `com.talero.encaixa`
-**Data controller:** Talero
-**Contact:** talero.dev@gmail.com
-**Last updated:** November 10, 2026
-**Document version:** 1.0
+- **App:** Encaixa: Offline Block Puzzle
+- **Package name:** `com.talero.encaixa`
+- **Data controller:** Leu Krasouski, trading as Talero Apps (Warsaw, Poland)
+- **Contact:** talero.dev@gmail.com
+- **Last updated:** December 3, 2026
+- **Document version:** 1.1
 
 ---
 
@@ -23,10 +23,14 @@ your email, your calendar, your photos or your precise location.
 
 The controller of the personal data processed by this application, under Brazil's Lei Geral de
 Proteção de Dados (Law 13.709/2018, "LGPD") and under the EU General Data Protection Regulation
-("GDPR"), is **Talero**, reachable at **talero.dev@gmail.com**.
+("GDPR"), is **Leu Krasouski, trading as Talero Apps** ("Talero Apps", "we"), based in Warsaw,
+Poland. The postal address is available on request by email at **talero.dev@gmail.com**.
 
-That address is also the channel for the rights described in §15 and serves as the contact for the
-data protection officer / *encarregado* (LGPD art. 41).
+That email address is how to reach us: it is also the channel for the rights described in §15 and
+serves as the contact for the data protection officer / *encarregado* (LGPD art. 41).
+
+Talero Apps is established in the European Union (Poland), so no EU representative under Art. 27
+GDPR is needed.
 
 ## 3. What stays on your device
 
@@ -228,6 +232,8 @@ clauses and applicable adequacy frameworks), described in the
 [Ads Data Processing Terms](https://business.safety.google/adsprocessing/) and at the
 [Google Privacy Hub](https://policies.google.com/privacy).
 
+Messages you send us by email are handled by Talero Apps in Poland, in the European Union.
+
 ## 11. How long data is kept
 
 - **On your device:** until you uninstall the app or use **Settings → Delete my data**. There is no
@@ -319,8 +325,10 @@ You may also complain to Brazil's data protection authority, the **ANPD**:
 
 **Under the GDPR**, if you are in the EEA, the UK or Switzerland, you have the rights of access
 (art. 15), rectification (16), erasure (17), restriction (18), portability (20), objection (21) and
-withdrawal of consent at any time (7(3)), plus the right to lodge a complaint with your national
-supervisory authority.
+withdrawal of consent at any time (7(3)), plus the right to lodge a complaint with the Polish
+supervisory authority, the President of the Personal Data Protection Office (Prezes Urzędu Ochrony
+Danych Osobowych, UODO, [uodo.gov.pl](https://uodo.gov.pl)), or with the authority of your own
+EU/EEA country (in the UK or Switzerland, with your national supervisory authority).
 
 To exercise any of them: **talero.dev@gmail.com**.
 
@@ -330,10 +338,17 @@ When this policy changes we will update the "Last updated" date at the top and p
 version at **https://github.com/talero-dev/encaixa-privacy-policy**. Material changes will also be noted in the Google Play release
 notes. Continuing to use the app after an update means you are aware of the new version.
 
+**Version history**
+
+- **1.1** (December 3, 2026) — operator identity stated: Leu Krasouski (Talero Apps), Warsaw,
+  Poland; no change to data processing.
+- **1.0** (November 10, 2026) — first version.
+
 ## 17. Contact
 
-**Data controller:** Talero
-**Privacy contact:** talero.dev@gmail.com
+- **Data controller:** Leu Krasouski, trading as Talero Apps
+- **Location:** Warsaw, Poland (postal address available on request at talero.dev@gmail.com)
+- **Privacy contact:** talero.dev@gmail.com
 
 ---
 
@@ -358,12 +373,12 @@ The three Firebase components are present only in the configuration described in
 > Versão primária: **português do Brasil**. A versão em inglês desta política é uma tradução de
 > cortesia; em caso de divergência, prevalece este texto.
 
-**Aplicativo:** Encaixa: Blocos Offline
-**Identificador do pacote:** `com.talero.encaixa`
-**Controlador dos dados:** Talero
-**Contato:** talero.dev@gmail.com
-**Última atualização:** 10 de novembro de 2026
-**Versão do documento:** 1.0
+- **Aplicativo:** Encaixa: Blocos Offline
+- **Identificador do pacote:** `com.talero.encaixa`
+- **Controlador dos dados:** Leu Krasouski, que atua sob o nome comercial Talero Apps (Varsóvia, Polônia)
+- **Contato:** talero.dev@gmail.com
+- **Última atualização:** 3 de dezembro de 2026
+- **Versão do documento:** 1.1
 
 ---
 
@@ -377,11 +392,17 @@ travou — nunca seu nome, seu e-mail, sua agenda, suas fotos ou sua localizaç�
 ## 2. Quem é o responsável
 
 O controlador dos dados tratados por este aplicativo, nos termos da Lei nº 13.709/2018 (LGPD), é
-**Talero**, que pode ser contatado em **talero.dev@gmail.com**.
+**Leu Krasouski, que atua sob o nome comercial Talero Apps** ("Talero Apps"), estabelecido em
+Varsóvia, Polônia. O endereço postal é informado mediante solicitação pelo e-mail
+**talero.dev@gmail.com**.
 
-Esse mesmo endereço é o canal para exercer os direitos descritos na §15 e funciona como contato do
-encarregado pelo tratamento de dados pessoais (LGPD, art. 41). Para o Regulamento Geral de Proteção
-de Dados da União Europeia (GDPR), **Talero** atua como *controller*.
+Esse e-mail é o nosso canal de contato: é também o canal para exercer os direitos descritos na §15 e
+funciona como contato do encarregado pelo tratamento de dados pessoais (LGPD, art. 41). Para o
+Regulamento Geral de Proteção de Dados da União Europeia (GDPR), a **Talero Apps** atua como
+*controller*.
+
+A Talero Apps está estabelecida na União Europeia (Polônia); por isso, não é necessário designar
+representante na UE nos termos do art. 27 do GDPR.
 
 ## 3. O que fica guardado no seu aparelho
 
@@ -590,6 +611,9 @@ publica (cláusulas contratuais padrão e programas de adequação aplicáveis),
 [Termos de Processamento de Dados de Publicidade](https://business.safety.google/adsprocessing/) e
 na [Central de Privacidade do Google](https://policies.google.com/privacy).
 
+As mensagens que você nos envia por e-mail são tratadas pela Talero Apps na Polônia, na União
+Europeia.
+
 ## 11. Por quanto tempo os dados ficam
 
 - **No seu aparelho:** até você desinstalar o app ou usar **Configurações → Excluir meus dados**.
@@ -688,7 +712,10 @@ Você também pode apresentar reclamação à **Autoridade Nacional de Proteçã
 **Pelo GDPR**, se você estiver no Espaço Econômico Europeu, no Reino Unido ou na Suíça, você tem
 direito de acesso (art. 15), retificação (16), apagamento (17), limitação do tratamento (18),
 portabilidade (20), oposição (21) e de revogar o consentimento a qualquer momento (7(3)), além do
-direito de reclamar à autoridade de proteção de dados do seu país.
+direito de reclamar à autoridade de controle polonesa, o Presidente do Escritório de Proteção de
+Dados Pessoais (Prezes Urzędu Ochrony Danych Osobowych, UODO, [uodo.gov.pl](https://uodo.gov.pl)),
+ou à autoridade de proteção de dados do seu país na UE/EEE (no Reino Unido ou na Suíça, à
+autoridade nacional de proteção de dados).
 
 Para exercer qualquer um deles: **talero.dev@gmail.com**.
 
@@ -699,10 +726,17 @@ nova versão em **https://github.com/talero-dev/encaixa-privacy-policy**. Mudan�
 nas notas da versão na Google Play. Continuar usando o app depois da atualização significa que você
 tomou conhecimento da nova versão.
 
+**Histórico de versões**
+
+- **1.1** (3 de dezembro de 2026) — identificação do operador informada: Leu Krasouski (Talero
+  Apps), Varsóvia, Polônia; nenhuma mudança no tratamento de dados.
+- **1.0** (10 de novembro de 2026) — primeira versão.
+
 ## 17. Contato
 
-**Controlador dos dados:** Talero
-**Contato de privacidade:** talero.dev@gmail.com
+- **Controlador dos dados:** Leu Krasouski, que atua sob o nome comercial Talero Apps
+- **Localização:** Varsóvia, Polônia (endereço postal disponível mediante solicitação em talero.dev@gmail.com)
+- **Contato de privacidade:** talero.dev@gmail.com
 
 ---
 
