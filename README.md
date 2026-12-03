@@ -5,7 +5,7 @@
 
 - **App:** Encaixa: Offline Block Puzzle
 - **Package name:** `com.talero.encaixa`
-- **Data controller:** Leu Krasouski, trading as Talero Apps (Warsaw, Poland)
+- **Data controller:** Leu Krasouski, trading as Talero Apps (sole trader registered in Poland, NIP 9522253012, REGON 527911009), Warsaw, Poland
 - **Contact:** talero.dev@gmail.com
 - **Last updated:** December 3, 2026
 - **Document version:** 1.1
@@ -23,8 +23,8 @@ your email, your calendar, your photos or your precise location.
 
 The controller of the personal data processed by this application, under Brazil's Lei Geral de
 Proteção de Dados (Law 13.709/2018, "LGPD") and under the EU General Data Protection Regulation
-("GDPR"), is **Leu Krasouski, trading as Talero Apps** ("Talero Apps", "we"), based in Warsaw,
-Poland. The postal address is available on request by email at **talero.dev@gmail.com**.
+("GDPR"), is **Leu Krasouski, trading as Talero Apps** (sole trader registered in Poland, NIP 9522253012, REGON 527911009;
+"Talero Apps", "we"), ul. Mieczysława Pożaryskiego 65, 04-632 Warszawa, Poland. Email: **talero.dev@gmail.com**.
 
 That email address is how to reach us: it is also the channel for the rights described in §15 and
 serves as the contact for the data protection officer / *encarregado* (LGPD art. 41).
@@ -340,14 +340,15 @@ notes. Continuing to use the app after an update means you are aware of the new 
 
 **Version history**
 
-- **1.1** (December 3, 2026) — operator identity stated: Leu Krasouski (Talero Apps), Warsaw,
-  Poland; no change to data processing.
+- **1.1** (December 3, 2026) — operator identity stated: Leu Krasouski (Talero Apps), sole trader
+  registered in Poland (NIP 9522253012, REGON 527911009), ul. Mieczysława Pożaryskiego 65, 04-632 Warszawa, Poland;
+  no change to data processing.
 - **1.0** (November 10, 2026) — first version.
 
 ## 17. Contact
 
-- **Data controller:** Leu Krasouski, trading as Talero Apps
-- **Location:** Warsaw, Poland (postal address available on request at talero.dev@gmail.com)
+- **Data controller:** Leu Krasouski, trading as Talero Apps (sole trader registered in Poland, NIP 9522253012, REGON 527911009)
+- **Address:** ul. Mieczysława Pożaryskiego 65, 04-632 Warszawa, Poland
 - **Privacy contact:** talero.dev@gmail.com
 
 ---
@@ -375,7 +376,7 @@ The three Firebase components are present only in the configuration described in
 
 - **Aplicativo:** Encaixa: Blocos Offline
 - **Identificador do pacote:** `com.talero.encaixa`
-- **Controlador dos dados:** Leu Krasouski, que atua sob o nome comercial Talero Apps (Varsóvia, Polônia)
+- **Controlador dos dados:** Leu Krasouski, que atua sob o nome comercial Talero Apps (empresário individual registrado na Polônia, NIP 9522253012, REGON 527911009), Varsóvia, Polônia
 - **Contato:** talero.dev@gmail.com
 - **Última atualização:** 3 de dezembro de 2026
 - **Versão do documento:** 1.1
@@ -392,9 +393,8 @@ travou — nunca seu nome, seu e-mail, sua agenda, suas fotos ou sua localizaç�
 ## 2. Quem é o responsável
 
 O controlador dos dados tratados por este aplicativo, nos termos da Lei nº 13.709/2018 (LGPD), é
-**Leu Krasouski, que atua sob o nome comercial Talero Apps** ("Talero Apps"), estabelecido em
-Varsóvia, Polônia. O endereço postal é informado mediante solicitação pelo e-mail
-**talero.dev@gmail.com**.
+**Leu Krasouski, que atua sob o nome comercial Talero Apps** (empresário individual registrado na Polônia, NIP 9522253012, REGON 527911009;
+"Talero Apps"), estabelecido em ul. Mieczysława Pożaryskiego 65, 04-632 Varsóvia, Polônia. E-mail: **talero.dev@gmail.com**.
 
 Esse e-mail é o nosso canal de contato: é também o canal para exercer os direitos descritos na §15 e
 funciona como contato do encarregado pelo tratamento de dados pessoais (LGPD, art. 41). Para o
@@ -729,13 +729,14 @@ tomou conhecimento da nova versão.
 **Histórico de versões**
 
 - **1.1** (3 de dezembro de 2026) — identificação do operador informada: Leu Krasouski (Talero
-  Apps), Varsóvia, Polônia; nenhuma mudança no tratamento de dados.
+  Apps), empresário individual registrado na Polônia (NIP 9522253012, REGON 527911009),
+  ul. Mieczysława Pożaryskiego 65, 04-632 Varsóvia, Polônia; nenhuma mudança no tratamento de dados.
 - **1.0** (10 de novembro de 2026) — primeira versão.
 
 ## 17. Contato
 
-- **Controlador dos dados:** Leu Krasouski, que atua sob o nome comercial Talero Apps
-- **Localização:** Varsóvia, Polônia (endereço postal disponível mediante solicitação em talero.dev@gmail.com)
+- **Controlador dos dados:** Leu Krasouski, que atua sob o nome comercial Talero Apps (empresário individual registrado na Polônia, NIP 9522253012, REGON 527911009)
+- **Endereço:** ul. Mieczysława Pożaryskiego 65, 04-632 Varsóvia, Polônia
 - **Contato de privacidade:** talero.dev@gmail.com
 
 ---
